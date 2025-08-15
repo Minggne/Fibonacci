@@ -1,0 +1,6 @@
+g++ fibonacci_dequy.cpp -o fib_rec;  ./fib_rec.exe
+g++ fibonacci_vonglap.cpp -o fib_loop; ./fib_loop.exe
+g++ fibonacci_dequy_dp.cpp -O2 -o fib_dp; ./fib_dp.exe
+=======================
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+./run_bench.ps1
